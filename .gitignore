@@ -6,3 +6,4 @@ __pycache__/
 .env
 commentary-qa/chunk_embeddings.json
 play-analysis/generated_plays.json
+play-analysis/regenerated/
