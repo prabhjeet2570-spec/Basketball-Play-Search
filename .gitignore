@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.mp4
+*.wav
+.env
+commentary-qa/chunk_embeddings.json
