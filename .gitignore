@@ -5,3 +5,4 @@ __pycache__/
 *.wav
 .env
 commentary-qa/chunk_embeddings.json
+play-analysis/generated_plays.json
