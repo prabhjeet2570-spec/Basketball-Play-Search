@@ -1,0 +1,3 @@
+# The notebooks are walkthroughs. The app and pipeline live in Python modules.
+commentary-qa/commentary.ipynb linguist-documentation
+play-analysis/play_analysis.ipynb linguist-documentation
